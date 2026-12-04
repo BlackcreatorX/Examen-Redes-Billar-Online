@@ -11,6 +11,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Raziel/Escenas/ReyDeLaMesa.unity
     guid: 58294cd4bff07c747991d41744cb5df7
+  - enabled: 1
+    path: Assets/Saul/SaulBillar.unity
+    guid: 4a5e77adddd5a504e83d92b11f17f68e
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
