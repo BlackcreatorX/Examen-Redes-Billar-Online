@@ -112,3 +112,7 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+.agents/
+.claude/
+GUIA_MONTAJE_CAOS_MAGNETICO.md
+Editor/
