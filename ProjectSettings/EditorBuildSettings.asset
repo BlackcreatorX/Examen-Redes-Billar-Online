@@ -5,8 +5,8 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 0
-    path: Assets/Scenes/SampleScene.unity
+  - enabled: 1
+    path: Assets/Luis/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
   - enabled: 1
     path: Assets/Raziel/Escenas/ReyDeLaMesa.unity
@@ -14,6 +14,15 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Rodri/Scenes_R/LaUltimaTronera.unity
     guid: 3104c1ebd726ec140a5557d23c9c04d6
+  - enabled: 1
+    path: "Assets/Luis/Scenes/Caos Magn\xE9tico.unity"
+    guid: 6b7f892217a8569489c25743bce1dd61
+  - enabled: 1
+    path: Assets/Saul/SaulBillar.unity
+    guid: 4a5e77adddd5a504e83d92b11f17f68e
+  - enabled: 1
+    path: Assets/Jose/BolaCaliente.unity
+    guid: 4da3ff2cacef53c4e86e69d1dca73378
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
